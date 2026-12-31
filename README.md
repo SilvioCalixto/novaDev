@@ -1,12 +1,12 @@
 # NovaDev
 
-Repositório de registro e planejamento da NovaDev, iniciativa própria de desenvolvimento web do Silvio Calixto.
+A NovaDev é uma iniciativa minha de desenvolvimento web, e este repositório é onde guardo o registro e o planejamento dela. Por aqui, por enquanto, está só este README — o código dos estudos e dos sites relacionados fica nos outros repositórios do meu perfil, como o `empresaDev`, onde está o site institucional da marca.
 
-Sendo direto: **este repositório contém apenas este README — não há código aqui.** Ele existe como ponto de referência do projeto (nome, intenção e link do portfólio), enquanto os estudos e sites relacionados ficam em outros repositórios do perfil, como o `empresaDev`, que guarda o site institucional da marca.
+Prefiro deixar isso claro desde o início: a NovaDev ainda está em fase de planejamento e construção. Não vou inventar clientes nem resultados que ainda não existem; quando houver algo concreto para mostrar, é aqui que vou registrar a evolução do projeto.
 
 - Portfólio: https://novadev.site.je/
 - LinkedIn: https://www.linkedin.com/in/silviocalixto/
 
-## Estado do projeto
+---
 
-Planejamento/registro, sem nada para instalar ou rodar. Não há clientes, preços ou produto descritos aqui porque, neste repositório, eles simplesmente não existem — qualquer evolução do projeto será registrada quando houver algo concreto para mostrar.
+Silvio Calixto da Silva
